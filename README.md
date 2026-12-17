@@ -91,7 +91,7 @@ El script [`instalador/gymfit.iss`](instalador/gymfit.iss) genera `GymFitManager
 - Ofrece **ejecutar la aplicación** al terminar.
 - Está en español y crea un desinstalador.
 
-![Compilación del instalador](capturas/10-inno-compilacion-completa_.png)
+![Compilación del instalador](capturas/10-inno-compilacion-completa..png)
 
 ## 5. Paquete Linux (DEB)
 
