@@ -78,7 +78,7 @@ La configuración está guardada en [`instalador/gymfit-launch4j.xml`](instalado
 ![Launch4j · Basic](capturas/06-launch4j-basic.png)
 ![Launch4j · Header](capturas/07-launch4j-header.png)
 ![Launch4j · JRE](capturas/08-launch4j-jre.png)
-![El EXE generado junto al JAR y el icono](capturas/09-_exe-ejecutado.png)
+![El EXE generado junto al JAR y el icono](capturas/09-.exe-ejecutado.png)
 
 ## 4. Asistente de instalación con Inno Setup
 
