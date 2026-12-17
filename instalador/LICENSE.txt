@@ -1,0 +1,11 @@
+LICENCIA DE USO DE GYMFIT MANAGER
+
+Copyright (c) 2026 GymFit.
+
+Se concede permiso para instalar y usar este software en los equipos de la
+cadena GymFit, con fines de gestion de socios.
+
+El software se entrega "tal cual", sin garantia de ningun tipo. Los autores no
+seran responsables de danos derivados de su uso.
+
+Al continuar con la instalacion acepta los terminos de esta licencia.
