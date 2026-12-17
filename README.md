@@ -56,7 +56,7 @@ jar tf C:\gymfit-entrega\dist\GymFitManager.jar | findstr META-INF
 El keystore y la contraseña **no están en el repositorio**: se guardan fuera del proyecto. La verificación indica `jar verified`. Como el certificado es autofirmado (no lo ha emitido una autoridad de certificación) y la firma no lleva sello de tiempo, `jarsigner` muestra avisos; son esperables en un certificado creado para esta práctica.
 
 ![Creación del keystore con el alias gymfit](capturas/03-keytool.png)
-![Firma del JAR](capturas/04-_jar_firmado.png)
+![Firma del JAR](capturas/04-.jar-firmado.png)
 ![Verificación: jar verified](capturas/04_1-firma__jar_verificada.png)
 ![META-INF con GYMFIT.SF y GYMFIT.DSA](capturas/05-meta-inf.png)
 
