@@ -57,7 +57,7 @@ El keystore y la contraseña **no están en el repositorio**: se guardan fuera d
 
 ![Creación del keystore con el alias gymfit](capturas/03-keytool.png)
 ![Firma del JAR](capturas/04-.jar-firmado.png)
-![Verificación: jar verified](capturas/04_1-firma__jar_verificada.png)
+![Verificación: jar verified](capturas/04.1-firma-.jar-verificada.png)
 ![META-INF con GYMFIT.SF y GYMFIT.DSA](capturas/05-meta-inf.png)
 
 ## 3. Ejecutable EXE con Launch4j
